@@ -1,6 +1,6 @@
 # StreamMix extension
 
-Browser extension that adds a volume slider and a mute button for each audio track on the Twitch player: turn down the music or the game, keep the voice. Free, no account needed.
+Browser extension that adds a volume slider, a mute button and a sound meter for each audio track on the Twitch player: turn down the music or the game, keep the voice. Free, no account needed.
 
 It works on channels whose streamer uses [StreamMix for OBS](https://github.com/StreamMIX/streammix-obs). If anything goes wrong, the normal Twitch sound comes back.
 
